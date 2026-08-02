@@ -1,0 +1,31 @@
+---
+title: "Google Shopping Ads: CPP Farm Store Application Reflection"
+author: "Michelle Diaz"
+date: "2026-07-27"
+format:
+  html:
+    embed-resources: true
+    theme: cosmo
+    toc: true
+---
+
+## Skillshop Module Completion
+
+The three assigned Skillshop modules were completed. Proof of completion is shown below.
+
+![Skillshop module completion](skillshop-completion.png)
+
+## CPP Farm Store Application Reflection
+
+CPP Farm Store can benefit greatly from integrating Google Shopping Ads into its business plan to grow its retail presence. Shopping Ads make the store easier to find through Google Search, which supports business growth, provides a more personalized experience that meets customer expectations, and builds trust and connection with shoppers. Because the store's goal is to drive sales both online and offline through an omnichannel strategy, it needs to create seamless shopping experiences, and Shopping Ads help by connecting consumers at every step of their journey. For CPP Farm Store specifically, the benefits include stronger engagement with shoppers and improved lead quality, broader discoverability on the search results page, and access to product-level performance data that shows how its products are performing across Google and against competitors.
+
+The customer segment that benefits most from improved online discovery is CPP Farm Store's ideal target: the local, value-conscious gift buyer between 35 and 65. This segment gains the most from Shopping Ads because these shoppers already use web search to find local and specialty shops, which is exactly where the store is currently hard to find. By investing in Google Shopping Ads and a stronger user experience, CPP Farm Store can widen its reach and surface in front of these potential customers at the moment they are searching.
+
+The main risk CPP Farm Store faces is that its current setup is not ready for Shopping Ads. On the Wix site, the gift boxes and baskets are displayed as a gallery page rather than active products a customer can actually purchase, so there is no real inventory, no clear pricing, and no description of what each basket contains. The store is also missing pieces Google requires, such as a clear business address, shipping costs, and a stated return policy. Before running any Shopping Ads, the store would need to fix these gaps first, because Google will not approve products that cannot be bought through a working checkout with complete and accurate information.
+
+My group can apply these concepts directly to our deliverables. For the Shopify Mini-Store, we can make sure the site meets all of Google's Shopping policy requirements so the store can fully benefit: proper prices, accurate inventory, well-written product descriptions, a clearly stated return policy, and an easy checkout system with payment options clearly displayed. For the Product Feed, we can structure the product data with the titles, prices, and descriptions that Shopping Ads pull from. For the Retail Media Setup, we can apply the Standard Shopping campaign and Pomona-area location targeting discussed above.
+
+## Appendix
+
+- **GitHub Pages:** [add your published URL here]
+- **GitHub Repo:** [add your repo URL here]
